@@ -165,8 +165,9 @@ travely/
 
 For issues or questions:
 
-- 📧 Email: support@travely.com.bd
-- 📞 Phone: +880 1700-000000
+- 📧 Email: travelybd@gmail.com
+- Email: mshihab141@gmail.com
+- 📞 Phone: +880 1771-506967
 
 ## License
 
